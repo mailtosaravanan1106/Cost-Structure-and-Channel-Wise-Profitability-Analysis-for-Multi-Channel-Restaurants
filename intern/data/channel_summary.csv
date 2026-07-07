@@ -1,0 +1,5 @@
+Channel,TotalOrders,TotalRevenue,TotalNetProfit,AvgMargin%,AvgProfitPerOrder,OverallProfitPerOrder
+InStore,371391,14284378.07,3828417.36,30.82,11.9,10.31
+UberEats,800353,30816371.49,258488.08,0.79,0.34,0.32
+DoorDash,436135,16789380.95,151122.25,0.79,0.34,0.35
+SelfDelivery,411255,15849176.29,3628278.44,22.6,8.78,8.82
